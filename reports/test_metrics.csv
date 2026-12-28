@@ -1,0 +1,9 @@
+Metric,Score
+Accuracy,0.8769230769230769
+Balanced Accuracy,0.8863636363636364
+Failure Precision,0.5625
+Failure Recall,0.9
+Failure F1,0.6923076923076923
+ROC AUC,0.9440909090909091
+Average Precision,0.7693763681513374
+Brier Score,0.09260186268970226
